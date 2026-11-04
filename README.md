@@ -82,4 +82,4 @@ table use the same cohort (`results/cohort.csv` is rebuilt by `build_cohort`).
 | Preprocessing + embeddings | Vineet | in progress |
 | Labels, folds, harness, baselines | Anusha | code done; waiting on phenotype columns + embeddings |
 | Temporal transformer | Arnav | in progress |
-| Report | Meredith | in progress |
+| Report | Meredith | done |
