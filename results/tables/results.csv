@@ -1,0 +1,13 @@
+subset,model,n,MAE,R2,Pearson r
+all,emb_diff_ridge,63,11.46 ± 0.36,-0.135 ± 0.070,-0.102 ± 0.097
+all,mean_predictor,63,10.73 ± 0.13,-0.032 ± 0.016,-0.233 ± 0.055
+all,single_scan_ridge,63,11.46 ± 0.89,-0.203 ± 0.211,-0.209 ± 0.093
+all,temporal_transformer,63,12.95 ± 0.60,-0.307 ± 0.111,-0.028 ± 0.090
+all,temporal_transformer_no_time,63,13.11 ± 0.77,-0.395 ± 0.180,-0.015 ± 0.137
+all,temporal_transformer_regularized,63,11.59 ± 0.63,-0.159 ± 0.108,-0.103 ± 0.079
+multi_visit,emb_diff_ridge,63,11.46 ± 0.36,-0.135 ± 0.070,-0.102 ± 0.097
+multi_visit,mean_predictor,63,10.73 ± 0.13,-0.032 ± 0.016,-0.233 ± 0.055
+multi_visit,single_scan_ridge,63,11.46 ± 0.89,-0.203 ± 0.211,-0.209 ± 0.093
+multi_visit,temporal_transformer,63,12.95 ± 0.60,-0.307 ± 0.111,-0.028 ± 0.090
+multi_visit,temporal_transformer_no_time,63,13.11 ± 0.77,-0.395 ± 0.180,-0.015 ± 0.137
+multi_visit,temporal_transformer_regularized,63,11.59 ± 0.63,-0.159 ± 0.108,-0.103 ± 0.079

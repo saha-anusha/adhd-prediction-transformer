@@ -55,6 +55,20 @@ python -m src.baselines.run_baselines        # real run (mean-only until embeddi
 Sanity check: on the dummy run, ridge baselines should have R² at or slightly below 0.
 A clearly positive R² on random features means something is leaking.
 
+## Temporal transformer and hypotheses
+
+The local `work/` outputs can be imported into the shared modeling interface, then used
+for the temporal transformer and its no-time ablation:
+
+```bash
+python -m src.data.import_work
+python -m src.models.temporal_transformer
+python -m src.baselines.run_baselines
+```
+
+See [the temporal transformer method and results](docs/temporal_transformer.md) for
+H1/H2 definitions, architecture, validation procedure, findings, and limitations.
+
 ## Adding a model to the results table
 ```python
 from src.config import SEEDS
@@ -81,5 +95,5 @@ table use the same cohort (`results/cohort.csv` is rebuilt by `build_cohort`).
 |---|---|---|
 | Preprocessing + embeddings | Vineet | in progress |
 | Labels, folds, harness, baselines | Anusha | code done; waiting on phenotype columns + embeddings |
-| Temporal transformer | Arnav | in progress |
+| Temporal transformer | Arnav | implemented; five-seed results in `results/tables/results.csv` |
 | Report | Meredith | done |
