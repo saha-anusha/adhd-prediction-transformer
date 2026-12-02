@@ -1,0 +1,1 @@
+work/preproc/**/*_desc-brainiacInput_T1w.nii.gz filter=lfs diff=lfs merge=lfs -text
