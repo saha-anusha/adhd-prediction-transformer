@@ -1,4 +1,4 @@
-bids_root: /home/vineet/Documents/DLSchizo/Data/ds007116download
+bids_root: /home/vineet/Documents/DLSchizo/data/ds007116-download
 out_dir: ./work
 
 run_policy: first
@@ -13,7 +13,7 @@ age:
   units: years
 
 phenotype:
-  file: /home/vineet/Documents/DLSchizo/Data/ds007116download/phenotype/eswan_adhd.tsv
+  file: /home/vineet/Documents/DLSchizo/data/ds007116-download/phenotype/eswan_adhd.tsv
   subject_col: participant_id
   session_col: session_id
   score_col: eswan_adhd_total_score

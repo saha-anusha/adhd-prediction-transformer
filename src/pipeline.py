@@ -41,13 +41,20 @@ def build_manifest(cfg: dict) -> pd.DataFrame:
     # age at scan
     a, ages = cfg["age"], []
     for p in root.glob(a["file_glob"]):
-        df = pd.read_csv(p, sep="\t")
+        try:
+            df = pd.read_csv(p, sep="\t")
+        except pd.errors.EmptyDataError:
+            log.warning("Skipping empty session table: %s", p)
+            continue
+        if df.empty:
+            log.warning("Skipping session table with no rows: %s", p)
+            continue
         subj = re.search(r"(sub-[^_/]+)", p.name).group(1)
         ages.append(pd.DataFrame({"subject": subj,
                                   "session": df[a["session_col"]].map(lambda s: _norm("ses-", s)),
                                   "age": pd.to_numeric(df[a["age_col"]], errors="coerce")}))
     if not ages:
-        raise SystemExit("No sessions.tsv files matched age.file_glob")
+        raise SystemExit(f"No session rows found under {root} for {a['file_glob']}")
     ages = pd.concat(ages)
     if a["units"] == "months":
         ages["age"] /= 12.0
@@ -107,7 +114,7 @@ def preprocess_one(row, cfg, template, out_path: Path) -> dict:
     import ants
     img = ants.image_read(row.path)
     if cfg["n4"]:
-        img = ants.n4_bias_correction(img)
+        img = ants.n4_bias_field_correction(img)
     with tempfile.TemporaryDirectory() as t:
         img = _skullstrip(img, row, cfg, Path(t))
     if template is not None:
