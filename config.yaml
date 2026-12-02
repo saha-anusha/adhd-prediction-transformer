@@ -28,8 +28,6 @@ skullstrip:
 registration:
   template: /home/vineet/.cache/templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_desc-brain_T1w.nii.gz
   transform: Affine
-target_shape: [96, 96, 96]
-normalize: zscore
 
 tasks: [concurrent, final, future]
 require_all_visits: true
