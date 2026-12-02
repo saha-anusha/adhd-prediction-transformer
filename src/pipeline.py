@@ -41,13 +41,20 @@ def build_manifest(cfg: dict) -> pd.DataFrame:
     # age at scan
     a, ages = cfg["age"], []
     for p in root.glob(a["file_glob"]):
-        df = pd.read_csv(p, sep="\t")
+        try:
+            df = pd.read_csv(p, sep="\t")
+        except pd.errors.EmptyDataError:
+            log.warning("Skipping empty session table: %s", p)
+            continue
+        if df.empty:
+            log.warning("Skipping session table with no rows: %s", p)
+            continue
         subj = re.search(r"(sub-[^_/]+)", p.name).group(1)
         ages.append(pd.DataFrame({"subject": subj,
                                   "session": df[a["session_col"]].map(lambda s: _norm("ses-", s)),
                                   "age": pd.to_numeric(df[a["age_col"]], errors="coerce")}))
     if not ages:
-        raise SystemExit("No sessions.tsv files matched age.file_glob")
+        raise SystemExit(f"No session rows found under {root} for {a['file_glob']}")
     ages = pd.concat(ages)
     if a["units"] == "months":
         ages["age"] /= 12.0
@@ -107,29 +114,32 @@ def preprocess_one(row, cfg, template, out_path: Path) -> dict:
     import ants
     img = ants.image_read(row.path)
     if cfg["n4"]:
-        img = ants.n4_bias_correction(img)
+        img = ants.n4_bias_field_correction(img)
     with tempfile.TemporaryDirectory() as t:
         img = _skullstrip(img, row, cfg, Path(t))
     if template is not None:
         reg = ants.registration(fixed=template, moving=img,
                                 type_of_transform=cfg["registration"]["transform"])
         img = reg["warpedmovout"]
-    brain_mm3 = float((img.numpy() > 0).sum() * np.prod(img.spacing))
-    img = ants.resample_image(img, tuple(cfg["target_shape"]), use_voxels=True, interp_type=4)
-    arr = img.numpy().astype(np.float32)
-    brain = arr > 0
-    if brain.sum() < 1000:
-        raise RuntimeError("no brain voxels after preprocessing")
-    v = arr[brain]
-    arr[brain] = (v - v.mean()) / (v.std() + 1e-8) if cfg["normalize"] == "zscore" \
-        else (v - v.min()) / (v.max() - v.min() + 1e-8)
-    arr[~brain] = 0.0
+    metrics = _brain_metrics(img)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    ants.image_write(img.new_image_like(arr), str(out_path))
-    return dict(brain_mm3=brain_mm3, brain_frac=float(brain.mean()))
+    # BrainIAC resizes and normalizes the registered image at inference.
+    ants.image_write(img, str(out_path))
+    return metrics
 
 
-def run_preprocess(cfg: dict, limit: int | None = None) -> pd.DataFrame:
+def _brain_metrics(img) -> dict:
+    arr = img.numpy()
+    if not np.isfinite(arr).all():
+        raise RuntimeError("non-finite voxels after preprocessing")
+    brain = arr > 0
+    if brain.sum() < 1000 or np.ptp(arr[brain]) == 0:
+        raise RuntimeError("insufficient brain intensity variation after preprocessing")
+    return dict(brain_mm3=float(brain.sum() * np.prod(img.spacing)),
+                brain_frac=float(brain.mean()))
+
+
+def run_preprocess(cfg: dict, limit: int | None = None, *, force: bool = False) -> pd.DataFrame:
 
     out = Path(cfg["out_dir"])
     man = pd.read_csv(out / "manifest.csv")
@@ -143,11 +153,11 @@ def run_preprocess(cfg: dict, limit: int | None = None) -> pd.DataFrame:
     recs = []
     for row in man.itertuples():
         dst = out / "preproc" / row.subject / row.session / \
-            f"{row.subject}_{row.session}_desc-preproc_T1w.nii.gz"
+            f"{row.subject}_{row.session}_desc-brainiacInput_T1w.nii.gz"
         rec = dict(subject=row.subject, session=row.session, preproc_path=str(dst), qc_ok=True, error="")
         try:
-            if dst.exists():                      # resume support
-                rec.update(brain_mm3=np.nan, brain_frac=np.nan)
+            if dst.exists() and not force and dst.stat().st_mtime_ns >= Path(row.path).stat().st_mtime_ns:
+                rec.update(_brain_metrics(ants.image_read(str(dst))))
             else:
                 rec.update(preprocess_one(row, cfg, template, dst))
         except Exception as e:                   
@@ -209,13 +219,14 @@ def main():
     ap.add_argument("--config", default="config.yaml")
     ap.add_argument("stage", choices=["manifest", "preprocess", "samples", "all"])
     ap.add_argument("--limit", type=int, help="preprocess only the first N subjects (smoke test)")
+    ap.add_argument("--force", action="store_true", help="regenerate preprocessed images")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     cfg = yaml.safe_load(open(args.config))
     if args.stage in ("manifest", "all"):
         build_manifest(cfg)
     if args.stage in ("preprocess", "all"):
-        run_preprocess(cfg, args.limit)
+        run_preprocess(cfg, args.limit, force=args.force)
     if args.stage in ("samples", "all"):
         build_samples(cfg)
 
