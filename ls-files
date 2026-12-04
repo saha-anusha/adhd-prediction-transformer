@@ -1,0 +1,246 @@
+ .gitattributes                                                               |   1 [32m+[m
+ work/embeddings/sub-138950/sub-138950_ses-1_brainiac_mean.npy                | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-138950/sub-138950_ses-2_brainiac_mean.npy                | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20139/sub-20139_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20139/sub-20139_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20149/sub-20149_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20149/sub-20149_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20188/sub-20188_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20188/sub-20188_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20214/sub-20214_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20214/sub-20214_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20238/sub-20238_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20238/sub-20238_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20253/sub-20253_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20253/sub-20253_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20258/sub-20258_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20258/sub-20258_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20259/sub-20259_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20259/sub-20259_ses-3_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20302/sub-20302_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20302/sub-20302_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20303/sub-20303_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20303/sub-20303_ses-3_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20305/sub-20305_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20305/sub-20305_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20310/sub-20310_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20310/sub-20310_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20328/sub-20328_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20328/sub-20328_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20399/sub-20399_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20399/sub-20399_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20427/sub-20427_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20427/sub-20427_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20463/sub-20463_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20463/sub-20463_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20494/sub-20494_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20494/sub-20494_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20533/sub-20533_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20533/sub-20533_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20572/sub-20572_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20572/sub-20572_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20626/sub-20626_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20626/sub-20626_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20712/sub-20712_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20712/sub-20712_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20721/sub-20721_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20721/sub-20721_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20818/sub-20818_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20818/sub-20818_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20823/sub-20823_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20823/sub-20823_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20836/sub-20836_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20836/sub-20836_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20865/sub-20865_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20865/sub-20865_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20866/sub-20866_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20866/sub-20866_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20902/sub-20902_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20902/sub-20902_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20916/sub-20916_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20916/sub-20916_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20923/sub-20923_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20923/sub-20923_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20936/sub-20936_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20936/sub-20936_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20966/sub-20966_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20966/sub-20966_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20968/sub-20968_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20968/sub-20968_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20976/sub-20976_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-20976/sub-20976_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21023/sub-21023_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21023/sub-21023_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21035/sub-21035_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21035/sub-21035_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21038/sub-21038_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21038/sub-21038_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21104/sub-21104_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21104/sub-21104_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21112/sub-21112_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21112/sub-21112_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21118/sub-21118_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21118/sub-21118_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21139/sub-21139_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21139/sub-21139_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21154/sub-21154_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21154/sub-21154_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21161/sub-21161_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21161/sub-21161_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21193/sub-21193_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21193/sub-21193_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21325/sub-21325_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21325/sub-21325_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21493/sub-21493_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21493/sub-21493_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21516/sub-21516_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21516/sub-21516_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21553/sub-21553_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21553/sub-21553_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21554/sub-21554_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21554/sub-21554_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21560/sub-21560_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21560/sub-21560_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21623/sub-21623_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21623/sub-21623_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21712/sub-21712_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21712/sub-21712_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21713/sub-21713_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21713/sub-21713_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21855/sub-21855_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-21855/sub-21855_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22045/sub-22045_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22045/sub-22045_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22064/sub-22064_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22064/sub-22064_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22473/sub-22473_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22473/sub-22473_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22510/sub-22510_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22510/sub-22510_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22617/sub-22617_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22617/sub-22617_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22618/sub-22618_ses-1_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/embeddings/sub-22618/sub-22618_ses-2_brainiac_mean.npy                  | Bin [31m0[m -> [32m3200[m bytes
+ work/preproc/sub-138950/ses-1/sub-138950_ses-1_desc-brainiacInput_T1w.nii.gz |   3 [32m+++[m
+ work/preproc/sub-138950/ses-2/sub-138950_ses-2_desc-brainiacInput_T1w.nii.gz |   3 [32m+++[m
+ work/preproc/sub-20139/ses-1/sub-20139_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20139/ses-2/sub-20139_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20149/ses-1/sub-20149_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20149/ses-2/sub-20149_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20188/ses-1/sub-20188_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20188/ses-2/sub-20188_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20214/ses-1/sub-20214_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20214/ses-2/sub-20214_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20238/ses-1/sub-20238_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20238/ses-2/sub-20238_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20253/ses-1/sub-20253_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20253/ses-2/sub-20253_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20258/ses-1/sub-20258_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20258/ses-2/sub-20258_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20259/ses-1/sub-20259_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20259/ses-3/sub-20259_ses-3_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20302/ses-1/sub-20302_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20302/ses-2/sub-20302_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20303/ses-2/sub-20303_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20303/ses-3/sub-20303_ses-3_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20305/ses-1/sub-20305_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20305/ses-2/sub-20305_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20310/ses-1/sub-20310_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20310/ses-2/sub-20310_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20328/ses-1/sub-20328_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20328/ses-2/sub-20328_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20399/ses-1/sub-20399_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20399/ses-2/sub-20399_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20427/ses-1/sub-20427_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20427/ses-2/sub-20427_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20463/ses-1/sub-20463_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20463/ses-2/sub-20463_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20494/ses-1/sub-20494_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20494/ses-2/sub-20494_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20533/ses-1/sub-20533_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20533/ses-2/sub-20533_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20572/ses-1/sub-20572_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20572/ses-2/sub-20572_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20626/ses-1/sub-20626_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20626/ses-2/sub-20626_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20712/ses-1/sub-20712_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20712/ses-2/sub-20712_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20721/ses-1/sub-20721_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20721/ses-2/sub-20721_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20818/ses-1/sub-20818_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20818/ses-2/sub-20818_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20823/ses-1/sub-20823_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20823/ses-2/sub-20823_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20836/ses-1/sub-20836_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20836/ses-2/sub-20836_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20865/ses-1/sub-20865_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20865/ses-2/sub-20865_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20866/ses-1/sub-20866_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20866/ses-2/sub-20866_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20902/ses-1/sub-20902_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20902/ses-2/sub-20902_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20916/ses-1/sub-20916_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20916/ses-2/sub-20916_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20923/ses-1/sub-20923_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20923/ses-2/sub-20923_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20936/ses-1/sub-20936_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20936/ses-2/sub-20936_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20966/ses-1/sub-20966_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20966/ses-2/sub-20966_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20968/ses-1/sub-20968_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20968/ses-2/sub-20968_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20976/ses-1/sub-20976_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-20976/ses-2/sub-20976_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21023/ses-1/sub-21023_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21023/ses-2/sub-21023_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21035/ses-1/sub-21035_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21035/ses-2/sub-21035_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21038/ses-1/sub-21038_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21038/ses-2/sub-21038_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21104/ses-1/sub-21104_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21104/ses-2/sub-21104_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21112/ses-1/sub-21112_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21112/ses-2/sub-21112_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21118/ses-1/sub-21118_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21118/ses-2/sub-21118_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21139/ses-1/sub-21139_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21139/ses-2/sub-21139_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21154/ses-1/sub-21154_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21154/ses-2/sub-21154_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21161/ses-1/sub-21161_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21161/ses-2/sub-21161_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21193/ses-1/sub-21193_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21193/ses-2/sub-21193_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21325/ses-1/sub-21325_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21325/ses-2/sub-21325_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21493/ses-1/sub-21493_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21493/ses-2/sub-21493_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21516/ses-1/sub-21516_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21516/ses-2/sub-21516_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21553/ses-1/sub-21553_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21553/ses-2/sub-21553_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21554/ses-1/sub-21554_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21554/ses-2/sub-21554_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21560/ses-1/sub-21560_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21560/ses-2/sub-21560_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21623/ses-1/sub-21623_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21623/ses-2/sub-21623_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21712/ses-1/sub-21712_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21712/ses-2/sub-21712_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21713/ses-1/sub-21713_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21713/ses-2/sub-21713_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21855/ses-1/sub-21855_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-21855/ses-2/sub-21855_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22045/ses-1/sub-22045_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22045/ses-2/sub-22045_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22064/ses-1/sub-22064_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22064/ses-2/sub-22064_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22473/ses-1/sub-22473_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22473/ses-2/sub-22473_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22510/ses-1/sub-22510_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22510/ses-2/sub-22510_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22617/ses-1/sub-22617_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22617/ses-2/sub-22617_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22618/ses-1/sub-22618_ses-1_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ work/preproc/sub-22618/ses-2/sub-22618_ses-2_desc-brainiacInput_T1w.nii.gz   |   3 [32m+++[m
+ 245 files changed, 367 insertions(+)
