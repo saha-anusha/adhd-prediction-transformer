@@ -1,0 +1,7 @@
+subset,model,n,MAE,R2,Pearson r
+all,emb_diff_ridge,61,10.57 ± 0.24,-0.059 ± 0.054,-0.181 ± 0.173
+all,mean_predictor,61,10.42 ± 0.28,-0.037 ± 0.043,-0.228 ± 0.128
+all,single_scan_ridge,61,10.66 ± 0.21,-0.097 ± 0.048,-0.262 ± 0.117
+multi_visit,emb_diff_ridge,61,10.57 ± 0.24,-0.059 ± 0.054,-0.181 ± 0.173
+multi_visit,mean_predictor,61,10.42 ± 0.28,-0.037 ± 0.043,-0.228 ± 0.128
+multi_visit,single_scan_ridge,61,10.66 ± 0.21,-0.097 ± 0.048,-0.262 ± 0.117
