@@ -55,6 +55,20 @@ python -m src.baselines.run_baselines        # real run (mean-only until embeddi
 Sanity check: on the dummy run, ridge baselines should have R² at or slightly below 0.
 A clearly positive R² on random features means something is leaking.
 
+## Running the temporal model
+
+With the fixed mean-pooled BrainIAC embeddings in `work/embeddings/`, run:
+
+```bash
+python -m src.data.from_manifest
+python -m src.models.temporal_transformer
+```
+
+The temporal model uses the saved participant-level folds in `results/folds/` and writes
+predictions to `results/preds/`. The command also rebuilds `results/tables/results.csv`.
+See [the temporal model write-up](docs/temporal_transformer.md) for the architecture,
+ablations, and current results.
+
 ## Temporal transformer and hypotheses
 
 The local `work/` outputs can be imported into the shared modeling interface, then used

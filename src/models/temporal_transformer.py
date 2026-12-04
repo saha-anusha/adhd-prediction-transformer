@@ -8,13 +8,14 @@ import random
 
 import numpy as np
 import torch
+from sklearn.decomposition import PCA
 from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
 
 from src.config import SEEDS, K_FOLDS
-from src.data.import_work import import_work
+from src.data.from_manifest import main as build_model_index
 from src.data.cohort import build_cohort, load_embeddings
-from src.eval.folds import make_folds, load_folds
+from src.eval.folds import load_folds
 from src.eval.harness import save_preds, summarize
 
 
@@ -56,7 +57,8 @@ def arrays(cohort, embeddings):
 
 
 def fit_predict(scans, times, valid, y, train, test, seed, use_time,
-                epochs=120, patience=20, batch_size=16, device="cpu", regularized=False):
+                epochs=120, patience=20, batch_size=16, device="cpu", regularized=False,
+                pca_dim=None):
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -70,11 +72,20 @@ def fit_predict(scans, times, valid, y, train, test, seed, use_time,
     values = scans[fit_idx][valid[fit_idx]]
     mean, sd = values.mean(axis=0), values.std(axis=0).clip(min=1e-6)
     y_mean, y_sd = y[fit_idx].mean(), max(y[fit_idx].std(), 1e-6)
-    x = torch.from_numpy(np.clip((scans - mean) / sd, -10, 10).astype(np.float32)).to(device)
+    normalized = np.clip((scans - mean) / sd, -10, 10).astype(np.float32)
+    if pca_dim is not None:
+        # The unsupervised projection is learned only from inner-training scans.
+        pca = PCA(n_components=pca_dim, svd_solver="full")
+        pca.fit(normalized[fit_idx][valid[fit_idx]])
+        normalized = pca.transform(normalized.reshape(-1, scans.shape[-1]))
+        normalized = normalized.reshape(scans.shape[0], scans.shape[1], pca_dim)
+        component_sd = normalized[fit_idx][valid[fit_idx]].std(axis=0).clip(min=1e-6)
+        normalized = np.clip(normalized / component_sd, -10, 10).astype(np.float32)
+    x = torch.from_numpy(normalized).to(device)
     t = torch.from_numpy(times).to(device)
     mask = torch.from_numpy(valid).to(device)
     target = torch.from_numpy(((y - y_mean) / y_sd).astype(np.float32)).to(device)
-    model = TemporalTransformer(embedding_dim=scans.shape[-1],
+    model = TemporalTransformer(embedding_dim=x.shape[-1],
                                 width=16 if regularized else 64,
                                 dropout=0.4 if regularized else 0.2,
                                 use_time=use_time).to(device)
@@ -114,8 +125,7 @@ def fit_predict(scans, times, valid, y, train, test, seed, use_time,
 
 
 def run(seeds=SEEDS, device="cpu", epochs=120):
-    import_work()
-    make_folds()
+    build_model_index()
     embeddings = load_embeddings()
     cohort = build_cohort(embeddings)
     subs = cohort["sub"].to_numpy()
@@ -123,9 +133,10 @@ def run(seeds=SEEDS, device="cpu", epochs=120):
     scans, times, valid = arrays(cohort, embeddings)
     for seed in seeds:
         folds = load_folds(seed, subs)
-        for name, use_time, regularized in [("temporal_transformer", True, False),
-                                            ("temporal_transformer_no_time", False, False),
-                                            ("temporal_transformer_regularized", True, True)]:
+        for name, use_time, regularized, pca_dim in [("temporal_transformer", True, False, None),
+                                                     ("temporal_transformer_no_time", False, False, None),
+                                                     ("temporal_transformer_regularized", True, True, None),
+                                                     ("temporal_transformer_pca", True, True, 16)]:
             predictions = np.full(len(subs), np.nan, np.float32)
             for fold in range(K_FOLDS):
                 train, test = folds != fold, folds == fold
@@ -133,7 +144,7 @@ def run(seeds=SEEDS, device="cpu", epochs=120):
                     predictions[test] = fit_predict(scans, times, valid, y, train, test,
                                                     seed * 100 + fold, use_time,
                                                     epochs=epochs, device=device,
-                                                    regularized=regularized)
+                                                    regularized=regularized, pca_dim=pca_dim)
             if not np.isfinite(predictions).all():
                 raise ValueError("Missing or non-finite predictions")
             save_preds(name, seed, subs, y, predictions)
